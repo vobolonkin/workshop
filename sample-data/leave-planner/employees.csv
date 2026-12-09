@@ -1,0 +1,13 @@
+employee_id,name,team,role
+E001,Avery Hartley,Platform,Team Lead
+E002,Priya Nandakumar,Platform,Engineer
+E003,Tomas Lindqvist,Platform,Engineer
+E004,Grace Okafor,Platform,Engineer
+E005,Mateo Salazar,Platform,Analyst
+E006,Hana Yoshida,Platform,Engineer
+E007,Callum Reid,Insights,Team Lead
+E008,Noor Rahman,Insights,Analyst
+E009,Elena Petrova,Insights,Analyst
+E010,Jonas Weber,Insights,Data Scientist
+E011,Amara Diallo,Insights,Analyst
+E012,Liam Fitzgerald,Insights,Data Scientist
